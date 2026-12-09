@@ -1,0 +1,14 @@
+{
+  "project": "Apps",
+  "environment": "production",
+  "name": "",
+  "subdomain": "",
+  "port": 3000,
+  "branch": "main",
+  "buildType": "dockerfile",
+  "dockerfile": "Dockerfile",
+  "dockerContextPath": ".",
+  "dockerBuildStage": "",
+  "buildPath": "/",
+  "autoDeploy": true
+}
